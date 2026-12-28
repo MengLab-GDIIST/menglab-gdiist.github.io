@@ -237,8 +237,6 @@ for zh in (False, True):
             css=url('/assets/style.css'), fonts=url('/assets/fonts/fonts.css'),
             js=url('/assets/main.js'), favicon=url('/assets/favicon.svg'),
             home=page_url('/',zh),year=datetime.now().year,institute=e(site['institute']),
-            research=page_url('/research/',zh),openings=page_url('/join/',zh),
-            research_label=pages['research'][0],join_label=pages['join'][0],
             lang=tr('en','zh-CN'),other_lang=tr('zh-CN','en'),switch=tr('中文','EN'),
             other=page_url(path,not zh), english=page_url(path,False), chinese=page_url(path,True),
             skip=tr('Skip to content','跳至正文'),menu=tr('Toggle navigation','展开或收起导航'),
