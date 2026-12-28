@@ -1,0 +1,31 @@
+{
+  "intro": "We welcome students and researchers passionate about predictive coding, computational neuroscience, and brain-inspired intelligence to join our lab.",
+  "positions": [
+    {
+      "title": "Postdoctoral Researchers",
+      "requirement": "Ph.D. in computational neuroscience, machine learning, or a related field. Experience in electrophysiology or computational modeling is preferred."
+    },
+    {
+      "title": "Ph.D. Students",
+      "requirement": "Bachelor’s or master’s degree in mathematics, physics, computer science, neuroscience, or a related field, with a strong interest in computational neuroscience."
+    },
+    {
+      "title": "Master’s Students",
+      "requirement": "Bachelor’s degree in a related field, with a solid foundation in programming and mathematics."
+    },
+    {
+      "title": "Research Assistants",
+      "requirement": "Bachelor’s degree or above. Work on experimental data analysis and simulation platform maintenance."
+    },
+    {
+      "title": "Undergraduate Researchers / Interns",
+      "requirement": "Current undergraduate students interested in a thesis project or a short-term research internship."
+    }
+  ],
+  "application": "Please email your CV, including research experience and representative work, and a short statement of your research interests. Include the position you are applying for and your name in the email subject. Interviews will be arranged after the initial review.",
+  "offer": [
+    "Computing resources and experimental platforms at GIIST.",
+    "Collaboration and exchange opportunities with universities including NYU and Northwestern.",
+    "Competitive compensation and opportunities for growth."
+  ]
+}

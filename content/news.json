@@ -1,0 +1,26 @@
+[
+  {
+    "date": "2026-08-01",
+    "text": "I joined the Guangdong Institute of Intelligence Science and Technology as a Principal Investigator. Our lab is welcoming postdocs, Ph.D. students, research assistants, and interns.",
+    "link": "/join/",
+    "label": "Openings"
+  },
+  {
+    "date": "2026-03-12",
+    "text": "Our paper “Global error signal guides local optimization in mismatch calculation” was published in Nature Communications.",
+    "link": "https://www.nature.com/articles/s41467-026-70354-x",
+    "label": "Paper"
+  },
+  {
+    "date": "2026-01-01",
+    "text": "I gave an online invited talk at the Allen Institute on “Duet Predictive Coding: A Unified Framework for Surprise Detection in the Sensory Cortices”.",
+    "link": "/teaching/",
+    "label": "Talks"
+  },
+  {
+    "date": "2025-07-12",
+    "text": "Our preprint “Duet model unifies diverse neuroscience experimental findings on predictive coding” is available on bioRxiv.",
+    "link": "https://doi.org/10.1101/2025.07.12.664417",
+    "label": "Preprint"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "name": "Hongyu Meng",
+  "first_name": "Hongyu",
+  "last_name": "Meng",
+  "role": "Principal Investigator",
+  "lab": "Lab of Predictive Coding and Cognitive System",
+  "institute": "Guangdong Institute of Intelligence Science and Technology",
+  "email": "menghongyu@gdiist.cn",
+  "office": "Room 1811",
+  "photo": "/assets/images/people/meng-hongyu.jpg",
+  "description": "Decoding the brain's predictive and error-computing mechanisms to advance efficient brain-inspired AI",
+  "github": "https://github.com/MengLab-GDIIST",
+  "scholar": "",
+  "orcid": "",
+  "biography": [
+    "I am a Principal Investigator at the Guangdong Institute of Intelligence Science and Technology (GIIST) since August 2026, where I lead the Lab of Predictive Coding and Cognitive System. Previously, I was a postdoctoral researcher at the NYU Center for Neural Science, working with Prof. Xiao-Jing Wang. I received my Ph.D. in Applied Mathematics from Northwestern University, advised by Prof. Hermann Riecke, and my B.S. in Applied Mathematics from Peking University.",
+    "My research focuses on understanding how the brain computes predictions and prediction errors, and translating these principles into efficient brain-inspired intelligence."
+  ],
+  "openings": "I am actively looking for motivated postdoctoral researchers, Ph.D. and master’s students, research assistants, and research interns to join our group. We welcome applicants interested in computational neuroscience, predictive coding, and brain-inspired intelligence.",
+  "footer": "Lab of Predictive Coding and Cognitive System"
+}

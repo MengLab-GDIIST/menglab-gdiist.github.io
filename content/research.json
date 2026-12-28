@@ -1,0 +1,56 @@
+{
+  "mission": "Our research aims to uncover how the brain achieves efficient perception and learning through predictive coding, and to translate these principles into next-generation brain-inspired algorithms and neuromorphic computing systems.",
+  "goals": [
+    {
+      "title": "Neural mechanisms of predictive coding",
+      "description": "How internal representations and prediction errors arise across cell types, circuits, and brain-wide networks."
+    },
+    {
+      "title": "Predictive coding and brain-inspired AI",
+      "description": "Integrating predictive coding, local learning, and SNNs for neuromorphic chips and intelligent systems."
+    }
+  ],
+  "directions": [
+    {
+      "title": "Prediction error computation",
+      "description": "How the brain computes and encodes prediction errors, including top-down and bottom-up signal integration."
+    },
+    {
+      "title": "Cell-type-specific mechanisms",
+      "description": "Exploring the specific roles of different cell types (excitatory, inhibitory, VIP, SST) in predictive coding."
+    },
+    {
+      "title": "Neural dynamics",
+      "description": "How nonlinear dynamical processes in cortical circuits support prediction and error signal generation."
+    },
+    {
+      "title": "Spiking neural networks",
+      "description": "Building spiking neural network models with local learning rules for efficient spatiotemporal processing."
+    },
+    {
+      "title": "Neuromorphic computing",
+      "description": "Implementing predictive coding algorithms on neuromorphic chips for low-power, high-efficiency computing."
+    },
+    {
+      "title": "Embodied intelligence validation",
+      "description": "Validating brain-inspired algorithms on robotic platforms and virtual environments."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Where does \"Surprise\" come from?",
+      "description": "As shown in the example, how do we distinguish a Chihuahua from a blueberry muffin? They share highly similar low-level features like color and shape. One hypothesis is that the brain differentiates them through high-level semantic features (dog vs. cake). So, should high-level prediction error signals be detected in the primary sensory cortex?",
+      "image": "/assets/images/research/muffin-dog.png"
+    },
+    {
+      "title": "Neural mechanisms",
+      "description": "Through single-neuron electrophysiology, multi-neuron dynamics, and predictive coding models, we reveal how the brain forms and transmits internal representations. We study how prediction errors are generated and propagated across different neuron types, local circuits, and brain-wide networks, from microscopic ion channels and synaptic plasticity to macroscopic brain networks.",
+      "image": "/assets/images/research/42_84.12cm16比9课题组图片2.jpg"
+    },
+    {
+      "title": "Brain-inspired intelligent algorithms",
+      "description": "Translating neuroscience principles into brain-inspired algorithms. We migrate predictive coding mechanisms to Spiking Neural Networks (SNN), validate them through computer simulations, and finally implement low-power, high-efficiency perception and decision-making on embodied intelligence devices (e.g., robotic platforms), closing the loop from brain mechanisms to artificial intelligence.",
+      "image": "/assets/images/research/42_84.12cm16比9课题组图片3.jpg"
+    }
+  ]
+}

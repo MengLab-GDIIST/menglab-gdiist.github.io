@@ -1,0 +1,210 @@
+[
+  {
+    "year": 2026,
+    "title": "Global error signal guides local optimization in mismatch calculation",
+    "authors": [
+      "Meng JH",
+      "Wang X-J"
+    ],
+    "venue": "Nature Communications",
+    "doi": "https://www.nature.com/articles/s41467-026-70354-x",
+    "selected": true,
+    "citation": "Nature Communications, 17:3868, 2026",
+    "badge": "Nat. Commun. ’26"
+  },
+  {
+    "year": 2026,
+    "title": "In Search of Transcriptomic Correlates of Neuronal Firing-Rate Adaptation across Subtypes, Regions, and Species: A Patch-seq Analysis",
+    "authors": [
+      "Meng JH*",
+      "Kang Y*",
+      "Lai A",
+      "Feyerabend M",
+      "Inoue W",
+      "Martinez-Trujillo J",
+      "Rudy B",
+      "Wang X-J"
+    ],
+    "venue": "iScience",
+    "doi": "",
+    "selected": true,
+    "citation": "iScience, 2026. Accepted.",
+    "badge": "iScience ’26",
+    "preprint": "https://doi.org/10.1101/2024.12.05.627057"
+  },
+  {
+    "year": 2026,
+    "title": "Mechanistic computational models of cognition across scales and species",
+    "authors": [
+      "Froudist-Walsh S",
+      "Ivanov TG*",
+      "Fantacci T*",
+      "Magrou L*",
+      "Cho H",
+      "Russo E",
+      "Busch AN",
+      "Muller LE",
+      "Meng JH",
+      "Murray JD",
+      "Wang X-J"
+    ],
+    "venue": "Biological Psychiatry",
+    "doi": "",
+    "selected": false,
+    "citation": "Biological Psychiatry, 2026. Accepted.",
+    "badge": "Biol. Psychiatry ’26"
+  },
+  {
+    "year": 2025,
+    "title": "Duet model unifies diverse neuroscience experimental findings on predictive coding",
+    "authors": [
+      "Meng JH",
+      "Ross JM",
+      "Hamm JP",
+      "Wang X-J"
+    ],
+    "venue": "bioRxiv",
+    "doi": "https://doi.org/10.1101/2025.07.12.664417",
+    "selected": true,
+    "citation": "bioRxiv, 2025. Submitted.",
+    "badge": "bioRxiv ’25"
+  },
+  {
+    "year": 2025,
+    "title": "Inhibitory and disinhibitory VIP IN-mediated circuits in neocortex",
+    "authors": [
+      "Dellal S",
+      "Zurita H",
+      "Valero M",
+      "Abad-Perez P",
+      "Kruglikov I",
+      "Meng JH",
+      "Prönneke A",
+      "Hanson JL",
+      "Mir E",
+      "Ongaro M",
+      "Wang X-J",
+      "Buzsáki G",
+      "Machold R",
+      "Rudy B"
+    ],
+    "venue": "bioRxiv",
+    "doi": "https://doi.org/10.1101/2025.02.26.640383",
+    "selected": false,
+    "citation": "bioRxiv, 2025.",
+    "badge": "bioRxiv ’25"
+  },
+  {
+    "year": 2025,
+    "title": "Neural mechanisms of predictive processing: a collaborative community experiment through the OpenScope program",
+    "authors": [
+      "Aizenbud I",
+      "Audette N",
+      "Auksztulewicz R",
+      "Meng JH*",
+      "and collaborators"
+    ],
+    "venue": "arXiv",
+    "doi": "https://arxiv.org/abs/2504.09614",
+    "selected": false,
+    "citation": "arXiv, 2025. Submitted.",
+    "badge": "arXiv ’25"
+  },
+  {
+    "year": 2023,
+    "title": "Id2 GABAergic interneurons comprise a neglected fourth major group of cortical inhibitory cells",
+    "authors": [
+      "Machold R",
+      "Dellal S",
+      "Valero M",
+      "Zurita H",
+      "Kruglikov I",
+      "Meng JH",
+      "Hanson JL",
+      "Hashikawa Y",
+      "Schuman B",
+      "Buzsáki G",
+      "Rudy B"
+    ],
+    "venue": "eLife",
+    "doi": "https://elifesciences.org/articles/85893",
+    "selected": false,
+    "citation": "eLife, 12:e85893, 2023.",
+    "badge": "eLife ’23"
+  },
+  {
+    "year": 2023,
+    "title": "Mechanisms of dominant electrophysiological features of four subtypes of layer 1 interneurons",
+    "authors": [
+      "Meng JH",
+      "Schuman B",
+      "Rudy B",
+      "Wang X-J"
+    ],
+    "venue": "Journal of Neuroscience",
+    "doi": "https://doi.org/10.1523/JNEUROSCI.1876-22.2023",
+    "selected": true,
+    "citation": "Journal of Neuroscience, 43(18):3202–3218, 2023.",
+    "badge": "J. Neurosci. ’23"
+  },
+  {
+    "year": 2022,
+    "title": "Structural spine plasticity: Learning and forgetting of odor-specific subnetworks in the olfactory bulb",
+    "authors": [
+      "Meng JH",
+      "Riecke H"
+    ],
+    "venue": "PLoS Computational Biology",
+    "doi": "https://doi.org/10.1371/journal.pcbi.1010338",
+    "selected": true,
+    "citation": "PLoS Computational Biology, 18(10):e1010338, 2022.",
+    "badge": "PLoS CB ’22"
+  },
+  {
+    "year": 2021,
+    "title": "Interneuron activity-structural plasticity association is driven by context-dependent sensory experience",
+    "authors": [
+      "Saha S",
+      "Meng JH",
+      "Riecke H",
+      "Agoranos G",
+      "Sailor KA",
+      "Lledo PM"
+    ],
+    "venue": "bioRxiv",
+    "doi": "https://doi.org/10.1101/2021.01.28.428612",
+    "selected": false,
+    "citation": "bioRxiv, 2021.",
+    "badge": "bioRxiv ’21"
+  },
+  {
+    "year": 2018,
+    "title": "Synchronization by uncorrelated noise: interacting rhythms in interconnected oscillator networks",
+    "authors": [
+      "Meng JH",
+      "Riecke H"
+    ],
+    "venue": "Scientific Reports",
+    "doi": "https://www.nature.com/articles/s41598-018-24670-y",
+    "selected": true,
+    "citation": "Scientific Reports, 8:6949, 2018.",
+    "badge": "Sci. Rep. ’18"
+  },
+  {
+    "year": null,
+    "title": "Principles of large-scale cortical organization across species: network properties and hierarchical gradients",
+    "authors": [
+      "Magrou L",
+      "Froudist-Walsh S",
+      "Wang X-J",
+      "Meng JH",
+      "DeFelipe J",
+      "Murray JD"
+    ],
+    "venue": "Manuscript submitted",
+    "doi": "",
+    "selected": false,
+    "citation": "Manuscript submitted.",
+    "badge": "Submitted"
+  }
+]

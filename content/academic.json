@@ -1,0 +1,100 @@
+{
+  "teaching": [
+    {
+      "title": "NEURL-GA 3042 Computational Neuroscience",
+      "detail": "Adjunct Instructor, New York University. Designed and led technique-oriented interactive recitations.",
+      "date": "Fall 2023"
+    },
+    {
+      "title": "Computational & Cognitive Neuroscience Summer School",
+      "detail": "Teaching Assistant, Suzhou, China. Developed technical tutorials and guided summer school projects.",
+      "date": "Summer 2023"
+    },
+    {
+      "title": "NEURL-GA 3042 Computational Neuroscience",
+      "detail": "Invited Lecturer, New York University. Guest lecture on firing-rate patterns and short-term plasticity.",
+      "date": "Fall 2022"
+    },
+    {
+      "title": "Engineering Analysis 4, GEN_ENG 205-4",
+      "detail": "Teaching Assistant, Northwestern University.",
+      "date": "Winter 2018"
+    },
+    {
+      "title": "Engineering Analysis 4, GEN_ENG 205-4",
+      "detail": "Head Teaching Assistant, Northwestern University. Managed a team of 7 TAs supporting 200 students.",
+      "date": "Fall 2016"
+    },
+    {
+      "title": "Methods of Applied Mathematics, ES_APPM 311",
+      "detail": "Teaching Assistant, Northwestern University.",
+      "date": "Fall 2015"
+    },
+    {
+      "title": "Advanced Calculus, Math 234",
+      "detail": "Tutor, Northwestern University.",
+      "date": "Spring 2014"
+    }
+  ],
+  "talks": [
+    {
+      "title": "Duet Predictive Coding: A Unified Framework for Surprise Detection in the Sensory Cortices",
+      "events": [
+        "Allen Institute, hosted by Jerome Lecoq, online, January 2026",
+        "EPFL, hosted by the Gerstner lab, online, November 2025",
+        "Nathan S. Kline Institute for Psychiatric Research, hosted by the Hamm lab, October 2025",
+        "University of Bristol, hosted by the Froudist-Walsh lab, online, September 2025",
+        "Friedrich Miescher Institute for Biomedical Research, hosted by the Keller lab, online, August 2025"
+      ]
+    },
+    {
+      "title": "A minimal model that unifies local predictive coding protocols: Mechanisms and Predictions",
+      "events": [
+        "Flatiron Institute, New York, December 2024"
+      ]
+    },
+    {
+      "title": "In search of Genetic Correlates of Neuronal Firing-Rate Adaptation: A Patch-seq Analysis of Transcriptomic Subtypes",
+      "events": [
+        "Swartz Foundation Meeting, Seattle, July 2024"
+      ]
+    },
+    {
+      "title": "Insights from cell-level observations to distributed cognitive functions: L1 interneuron modeling and Patchseq data analysis",
+      "events": [
+        "NYU-ECNU Institute of Brain and Cognitive Science, NYU Shanghai, online, September 2023",
+        "Institute of Non-Equilibrium Systems, Beijing Normal University, August 2023",
+        "Research Center for Brain-inspired Intelligence, Xi’an Jiaotong University, August 2023",
+        "Lingang Laboratory of Shanghai, August 2023",
+        "Research Institute of Intelligent Complex Systems, Fudan University, August 2023",
+        "Brain Cognition and Brain Disease Institute of SIAT, CAS, Shenzhen, August 2023"
+      ]
+    }
+  ],
+  "awards": [],
+  "service": [
+    {
+      "title": "Journal Reviewer",
+      "items": [
+        "Communications Biology",
+        "PRX Life",
+        "Chaos",
+        "eNeuro"
+      ]
+    }
+  ],
+  "conferences": [
+    {
+      "title": "Duet Predictive Coding Unifies Mismatch Response and Deviant Detection: Theoretical Predictions and Data Validation",
+      "detail": "Society for Neuroscience, San Diego, 2025. Poster presentation."
+    },
+    {
+      "title": "Alignment between stimuli and prediction can explain deviant detection in a parsimonious model",
+      "detail": "Cosyne, Lisbon, 2024. Poster presentation."
+    },
+    {
+      "title": "Independent noise synchronizing population rhythms of networks of pulse-coupled oscillators",
+      "detail": "SIAM Conference on Applications of Dynamical Systems, Snowbird, 2017. Minisymposium talk."
+    }
+  ]
+}

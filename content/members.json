@@ -1,0 +1,116 @@
+[
+  {
+    "id": "meng-hongyu",
+    "name": "Hongyu Meng",
+    "role": "Principal Investigator",
+    "group": "Principal Investigator",
+    "photo": "/assets/images/people/meng-hongyu.jpg",
+    "research": "Predictive coding, computational neuroscience, brain-inspired AI",
+    "bio": "BS in Applied Mathematics from Peking University, PhD from Northwestern University, postdoctoral research at NYU Neuroscience Center, Principal Investigator at GIIST since August 2026.",
+    "status": "current",
+    "order": 1,
+    "links": {
+      "scholar": "",
+      "github": "",
+      "orcid": "",
+      "email": "menghongyu@gdiist.cn"
+    }
+  },
+  {
+    "id": "member-02",
+    "name": "Yufei Jin",
+    "role": "Research Assistant",
+    "group": "Research Assistants",
+    "photo": "/assets/images/people/yufei-jin-clean.png",
+    "research": "Neuronal electrophysiology, cortical hierarchy, computational neuroscience",
+    "bio": "Research focuses on the biophysical mechanisms of intrinsic neuronal properties and the molecular basis of cortical hierarchy. By integrating Patch-seq, computational modeling, and cross-species transcriptomic analysis, the work investigates how ion channels shape neuronal dynamics and how cell-type-specific gene expression varies along cortical hierarchy.",
+    "status": "current",
+    "order": 3,
+    "links": {}
+  },
+  {
+    "id": "member-03",
+    "name": "Yuanping Yang",
+    "role": "Research Assistant/Lab Manager",
+    "group": "Research Assistants",
+    "photo": "/assets/images/people/yuanping-yang-retouched.png",
+    "research": "Spiking neural networks, embodied intelligence",
+    "bio": "Research focuses on mathematical algorithms, spiking neural networks, and embodied intelligence, exploring biologically inspired spatiotemporal information processing mechanisms and their applications in robotic perception and decision-making.",
+    "status": "current",
+    "order": 4,
+    "links": {
+      "scholar": "",
+      "github": "",
+      "orcid": "",
+      "email": ""
+    }
+  },
+  {
+    "id": "member-04",
+    "name": "Weiwei Wu",
+    "role": "Research Assistant",
+    "group": "Research Assistants",
+    "photo": "/assets/images/people/weiwei-wu-clean.png",
+    "research": "Computational neuroscience, brain-inspired models",
+    "bio": "Research focuses on computational neuroscience and brain-inspired models, investigating computational principles of neural networks and their applications in intelligent systems.",
+    "status": "current",
+    "order": 5,
+    "links": {
+      "scholar": "",
+      "github": "",
+      "orcid": "",
+      "email": ""
+    }
+  },
+  {
+    "id": "member-05",
+    "name": "Yixin Xu",
+    "role": "Research Intern",
+    "group": "Research Interns",
+    "photo": "/assets/images/people/6.png",
+    "research": "Computational neuroscience, brain-inspired AI",
+    "bio": "BS in Biological Sciences from Nankai University; MS student in Artificial Intelligence at HKUST.",
+    "status": "current",
+    "order": 6,
+    "links": {
+      "scholar": "",
+      "github": "",
+      "orcid": "",
+      "email": ""
+    }
+  },
+  {
+    "id": "member-06",
+    "name": "Qiyuan Wu",
+    "role": "Research Intern",
+    "group": "Research Interns",
+    "photo": "/assets/images/people/7.png",
+    "research": "Artificial intelligence algorithm optimization",
+    "bio": "B.S. in Computer Science, South China Agricultural University; M.S. candidate in Information Science, Macau University of Science and Technology. Joined the research group as an intern since September 2026.",
+    "status": "current",
+    "order": 7,
+    "links": {
+      "scholar": "",
+      "github": "",
+      "orcid": "",
+      "email": ""
+    }
+  },
+  {
+    "id": "member-07",
+    "name": "Licheng Wu",
+    "role": "Research Intern",
+    "group": "Research Interns",
+    "photo": "/assets/images/people/8.png",
+    "research": "Predictive coding and model training",
+    "bio": "B.S. in Psychology, Shanghai University of Sport; M.S. candidate in Cognitive Neuroscience, University of Macau. Joined the research group as an intern in October 2026.",
+    "status": "current",
+    "order": 8,
+    "links": {
+      "scholar": "",
+      "github": "",
+      "orcid": "",
+      "email": ""
+    }
+  }
+]
