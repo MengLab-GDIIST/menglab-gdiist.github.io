@@ -1,12 +1,13 @@
 [
   {
     "id": "meng-hongyu",
-    "name": "Hongyu Meng",
+    "name": "John Hongyu Meng (孟洪宇)",
+    "layout": "wide",
     "role": "Principal Investigator",
     "group": "Principal Investigator",
-    "photo": "/assets/images/people/meng-hongyu.jpg",
+    "photo": "/assets/images/people/hongyu-meng-casual.jpg",
     "research": "Predictive coding, computational neuroscience, brain-inspired AI",
-    "bio": "BS in Applied Mathematics from Peking University, PhD from Northwestern University, postdoctoral research at NYU Neuroscience Center, Principal Investigator at GIIST since August 2026.",
+    "bio": "I grew up in Taiyuan (太原), a dry but pleasantly cool city in northern China, with a curiosity about both the world around me and the world within me. After completing my undergraduate studies at Peking University, my journey took me to Chicago and New York, before finally bringing me to the beautiful island of Hengqin (横琴).\n\nMy academic journey has been equally adventurous. Starting with mathematics, I gradually found my way into applied mathematics and eventually theoretical neuroscience. Along the way, I have explored transcriptomics, electrophysiology, local synaptic plasticity, neural rhythm synchronization, and cognitive function. More recently, I have become interested in extending my research to psychological experiments and exploring how neural computation can be implemented in hardware.\n\nOutside the lab, I enjoy hiking and rock climbing. There is something deeply satisfying about finding a new route, whether in the mountains or in science.",
     "status": "current",
     "order": 1,
     "links": {
@@ -14,6 +15,13 @@
       "github": "",
       "orcid": "",
       "email": "menghongyu@gdiist.cn"
+    },
+    "zh": {
+      "name": "孟洪宇",
+      "group": "课题组负责人",
+      "role": "课题组负责人",
+      "research": "预测编码、计算神经科学、类脑智能",
+      "bio": "我在山西太原长大，从小就对外面的世界和内心的天地充满好奇。本科毕业于北京大学后，我先后在芝加哥和纽约学习、工作，如今来到美丽的横琴岛，开启人生的新篇章。\n\n我的研究方向从基础数学，到应用数学，再到理论神经科学。这些年，我做过转录组和电生理数据分析，也研究过局部突触可塑性算法、神经节律的同步条件以及认知功能。最近，我开始尝试设计心理学实验，并探索类脑算法的硬件实现。\n\n科研之外，我喜欢徒步和攀岩。无论是爬山、攀岩还是做科研，我都很享受开拓新领域的过程。"
     }
   },
   {
@@ -21,21 +29,27 @@
     "name": "Yufei Jin",
     "role": "Research Assistant",
     "group": "Research Assistants",
-    "photo": "/assets/images/people/yufei-jin-clean.png",
+    "photo": "/assets/images/people/yufei-jin-casual.png",
     "research": "Neuronal electrophysiology, cortical hierarchy, computational neuroscience",
-    "bio": "Research focuses on the biophysical mechanisms of intrinsic neuronal properties and the molecular basis of cortical hierarchy. By integrating Patch-seq, computational modeling, and cross-species transcriptomic analysis, the work investigates how ion channels shape neuronal dynamics and how cell-type-specific gene expression varies along cortical hierarchy.",
+    "bio": "",
     "status": "current",
     "order": 3,
-    "links": {}
+    "links": {},
+    "zh": {
+      "name": "靳语飞",
+      "group": "科研助理",
+      "role": "科研助理",
+      "research": "神经元电生理、皮层层级结构、计算神经科学"
+    }
   },
   {
     "id": "member-03",
     "name": "Yuanping Yang",
     "role": "Research Assistant/Lab Manager",
     "group": "Research Assistants",
-    "photo": "/assets/images/people/yuanping-yang-retouched.png",
+    "photo": "/assets/images/people/yuanping-yang-casual.png",
     "research": "Spiking neural networks, embodied intelligence",
-    "bio": "Research focuses on mathematical algorithms, spiking neural networks, and embodied intelligence, exploring biologically inspired spatiotemporal information processing mechanisms and their applications in robotic perception and decision-making.",
+    "bio": "",
     "status": "current",
     "order": 4,
     "links": {
@@ -43,6 +57,12 @@
       "github": "",
       "orcid": "",
       "email": ""
+    },
+    "zh": {
+      "name": "杨元平",
+      "group": "科研助理",
+      "role": "科研助理兼实验室管理员",
+      "research": "脉冲神经网络、具身智能"
     }
   },
   {
@@ -50,9 +70,9 @@
     "name": "Weiwei Wu",
     "role": "Research Assistant",
     "group": "Research Assistants",
-    "photo": "/assets/images/people/weiwei-wu-clean.png",
+    "photo": "/assets/images/people/weiwei-wu-casual.jpg",
     "research": "Computational neuroscience, brain-inspired models",
-    "bio": "Research focuses on computational neuroscience and brain-inspired models, investigating computational principles of neural networks and their applications in intelligent systems.",
+    "bio": "",
     "status": "current",
     "order": 5,
     "links": {
@@ -60,6 +80,12 @@
       "github": "",
       "orcid": "",
       "email": ""
+    },
+    "zh": {
+      "name": "吴伟玮",
+      "group": "科研助理",
+      "role": "科研助理",
+      "research": "计算神经科学、类脑模型"
     }
   },
   {
@@ -67,9 +93,9 @@
     "name": "Yixin Xu",
     "role": "Research Intern",
     "group": "Research Interns",
-    "photo": "/assets/images/people/6.png",
+    "photo": "/assets/images/people/yixin-xu-casual.jpg",
     "research": "Computational neuroscience, brain-inspired AI",
-    "bio": "BS in Biological Sciences from Nankai University; MS student in Artificial Intelligence at HKUST.",
+    "bio": "",
     "status": "current",
     "order": 6,
     "links": {
@@ -77,6 +103,12 @@
       "github": "",
       "orcid": "",
       "email": ""
+    },
+    "zh": {
+      "name": "徐奕昕",
+      "group": "科研实习生",
+      "role": "科研实习生",
+      "research": "计算神经科学、类脑智能"
     }
   },
   {
@@ -84,9 +116,9 @@
     "name": "Qiyuan Wu",
     "role": "Research Intern",
     "group": "Research Interns",
-    "photo": "/assets/images/people/7.png",
+    "photo": "/assets/images/people/qiyuan-wu-casual.jpg",
     "research": "Artificial intelligence algorithm optimization",
-    "bio": "B.S. in Computer Science, South China Agricultural University; M.S. candidate in Information Science, Macau University of Science and Technology. Joined the research group as an intern since September 2026.",
+    "bio": "",
     "status": "current",
     "order": 7,
     "links": {
@@ -94,6 +126,12 @@
       "github": "",
       "orcid": "",
       "email": ""
+    },
+    "zh": {
+      "name": "吴启元",
+      "group": "科研实习生",
+      "role": "科研实习生",
+      "research": "人工智能算法优化"
     }
   },
   {
@@ -101,9 +139,9 @@
     "name": "Licheng Wu",
     "role": "Research Intern",
     "group": "Research Interns",
-    "photo": "/assets/images/people/8.png",
+    "photo": "/assets/images/people/licheng-wu-casual.png",
     "research": "Predictive coding and model training",
-    "bio": "B.S. in Psychology, Shanghai University of Sport; M.S. candidate in Cognitive Neuroscience, University of Macau. Joined the research group as an intern in October 2026.",
+    "bio": "",
     "status": "current",
     "order": 8,
     "links": {
@@ -111,6 +149,12 @@
       "github": "",
       "orcid": "",
       "email": ""
+    },
+    "zh": {
+      "name": "吴砺城",
+      "group": "科研实习生",
+      "role": "科研实习生",
+      "research": "预测编码与模型训练"
     }
   }
 ]

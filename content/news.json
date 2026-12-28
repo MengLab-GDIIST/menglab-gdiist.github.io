@@ -1,26 +1,42 @@
 [
   {
+    "date": "2026-12-09",
+    "text": "Our OpenScope review on the neural mechanisms of cortical predictive processing is now online in Physiological Reviews.",
+    "link": "https://doi.org/10.1152/physrev.90063.2026",
+    "label": "Read the review",
+    "zh": {
+      "text": "我们与 OpenScope 团队合作撰写的综述已在 Physiological Reviews 在线发表，探讨大脑皮层如何实现预测加工。",
+      "label": "阅读综述"
+    }
+  },
+  {
     "date": "2026-08-01",
-    "text": "I joined the Guangdong Institute of Intelligence Science and Technology as a Principal Investigator. Our lab is welcoming postdocs, Ph.D. students, research assistants, and interns.",
-    "link": "/join/",
-    "label": "Openings"
+    "text": "Hongyu Meng joined the Guangdong Institute of Intelligence Science and Technology as a Principal Investigator. Our lab is welcoming postdocs, Ph.D. students, research assistants, and interns.",
+    "link": "https://www.xiaohongshu.com/discovery/item/6a96a24e000000002b024d3c?source=webshare&xhsshare=pc_web&xsec_token=ABbQT2PSmqUVhIk_NXodSba_hqME2YRxqcqgjvXzAm-vg=&xsec_source=pc_share",
+    "label": "Openings",
+    "zh": {
+      "text": "孟洪宇加入广东省智能科学与技术研究院，担任课题组负责人。我们正在招收博士后、博士研究生、科研助理和实习生。",
+      "label": "查看招聘信息"
+    }
   },
   {
     "date": "2026-03-12",
     "text": "Our paper “Global error signal guides local optimization in mismatch calculation” was published in Nature Communications.",
     "link": "https://www.nature.com/articles/s41467-026-70354-x",
-    "label": "Paper"
+    "label": "Paper",
+    "zh": {
+      "text": "我们的论文《Global error signal guides local optimization in mismatch calculation》发表于 Nature Communications。",
+      "label": "阅读论文"
+    }
   },
   {
-    "date": "2026-01-01",
-    "text": "I gave an online invited talk at the Allen Institute on “Duet Predictive Coding: A Unified Framework for Surprise Detection in the Sensory Cortices”.",
-    "link": "/teaching/",
-    "label": "Talks"
-  },
-  {
-    "date": "2025-07-12",
-    "text": "Our preprint “Duet model unifies diverse neuroscience experimental findings on predictive coding” is available on bioRxiv.",
-    "link": "https://doi.org/10.1101/2025.07.12.664417",
-    "label": "Preprint"
+    "date": "2026-01-20",
+    "text": "Hongyu Meng gave an online invited talk at the Allen Institute on “Duet Predictive Coding: A Unified Framework for Surprise Detection in the Sensory Cortices”.",
+    "link": "https://allenneuraldynamics.github.io/openscope-community-predictive-processing/meetings/2026-01-20/",
+    "label": "Recording & meeting notes",
+    "zh": {
+      "text": "孟洪宇应邀在 Allen Institute 作线上报告，介绍如何用 Duet Predictive Coding 统一解释感觉皮层对意外刺激的检测。",
+      "label": "报告录像与会议纪要"
+    }
   }
 ]

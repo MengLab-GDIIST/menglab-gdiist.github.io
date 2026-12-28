@@ -3,37 +3,72 @@
     {
       "title": "NEURL-GA 3042 Computational Neuroscience",
       "detail": "Adjunct Instructor, New York University. Designed and led technique-oriented interactive recitations.",
-      "date": "Fall 2023"
+      "date": "Fall 2023",
+      "zh": {
+        "date": "2023 年秋",
+        "title": "计算神经科学（NEURL-GA 3042）",
+        "detail": "纽约大学兼职讲师，设计并主持以实践方法为主的互动习题课。"
+      }
     },
     {
       "title": "Computational & Cognitive Neuroscience Summer School",
       "detail": "Teaching Assistant, Suzhou, China. Developed technical tutorials and guided summer school projects.",
-      "date": "Summer 2023"
+      "date": "Summer 2023",
+      "zh": {
+        "date": "2023 年夏",
+        "title": "计算与认知神经科学暑期学校",
+        "detail": "在苏州担任助教，编写技术教程并指导学员完成研究项目。"
+      }
     },
     {
       "title": "NEURL-GA 3042 Computational Neuroscience",
       "detail": "Invited Lecturer, New York University. Guest lecture on firing-rate patterns and short-term plasticity.",
-      "date": "Fall 2022"
+      "date": "Fall 2022",
+      "zh": {
+        "date": "2022 年秋",
+        "title": "计算神经科学（NEURL-GA 3042）",
+        "detail": "受邀在纽约大学讲授神经元放电频率模式与短时可塑性。"
+      }
     },
     {
       "title": "Engineering Analysis 4, GEN_ENG 205-4",
       "detail": "Teaching Assistant, Northwestern University.",
-      "date": "Winter 2018"
+      "date": "Winter 2018",
+      "zh": {
+        "date": "2018 年冬",
+        "title": "工程分析 IV（GEN_ENG 205-4）",
+        "detail": "西北大学助教。"
+      }
     },
     {
       "title": "Engineering Analysis 4, GEN_ENG 205-4",
       "detail": "Head Teaching Assistant, Northwestern University. Managed a team of 7 TAs supporting 200 students.",
-      "date": "Fall 2016"
+      "date": "Fall 2016",
+      "zh": {
+        "date": "2016 年秋",
+        "title": "工程分析 IV（GEN_ENG 205-4）",
+        "detail": "西北大学助教负责人，带领 7 名助教为 200 名学生提供课程辅导。"
+      }
     },
     {
       "title": "Methods of Applied Mathematics, ES_APPM 311",
       "detail": "Teaching Assistant, Northwestern University.",
-      "date": "Fall 2015"
+      "date": "Fall 2015",
+      "zh": {
+        "date": "2015 年秋",
+        "title": "应用数学方法（ES_APPM 311）",
+        "detail": "西北大学助教。"
+      }
     },
     {
       "title": "Advanced Calculus, Math 234",
       "detail": "Tutor, Northwestern University.",
-      "date": "Spring 2014"
+      "date": "Spring 2014",
+      "zh": {
+        "date": "2014 年春",
+        "title": "高等微积分（Math 234）",
+        "detail": "西北大学课程辅导。"
+      }
     }
   ],
   "talks": [
@@ -45,19 +80,41 @@
         "Nathan S. Kline Institute for Psychiatric Research, hosted by the Hamm lab, October 2025",
         "University of Bristol, hosted by the Froudist-Walsh lab, online, September 2025",
         "Friedrich Miescher Institute for Biomedical Research, hosted by the Keller lab, online, August 2025"
-      ]
+      ],
+      "zh": {
+        "title": "Duet Predictive Coding：理解感觉皮层如何检测意外刺激的统一框架",
+        "events": [
+          "2026 年 1 月 · Allen Institute，Jerome Lecoq 邀请，线上报告",
+          "2025 年 11 月 · EPFL，Gerstner 课题组邀请，线上报告",
+          "2025 年 10 月 · Nathan S. Kline 精神病学研究所，Hamm 课题组邀请",
+          "2025 年 9 月 · 布里斯托大学，Froudist-Walsh 课题组邀请，线上报告",
+          "2025 年 8 月 · Friedrich Miescher 生物医学研究所，Keller 课题组邀请，线上报告"
+        ]
+      }
     },
     {
       "title": "A minimal model that unifies local predictive coding protocols: Mechanisms and Predictions",
       "events": [
         "Flatiron Institute, New York, December 2024"
-      ]
+      ],
+      "zh": {
+        "title": "用极简模型统一解释局部预测编码实验：机制与预测",
+        "events": [
+          "2024 年 12 月 · 纽约，Flatiron Institute"
+        ]
+      }
     },
     {
       "title": "In search of Genetic Correlates of Neuronal Firing-Rate Adaptation: A Patch-seq Analysis of Transcriptomic Subtypes",
       "events": [
         "Swartz Foundation Meeting, Seattle, July 2024"
-      ]
+      ],
+      "zh": {
+        "title": "哪些基因与神经元放电频率适应有关？基于 Patch-seq 的转录组亚型分析",
+        "events": [
+          "2024 年 7 月 · 西雅图，Swartz 基金会会议"
+        ]
+      }
     },
     {
       "title": "Insights from cell-level observations to distributed cognitive functions: L1 interneuron modeling and Patchseq data analysis",
@@ -68,7 +125,18 @@
         "Lingang Laboratory of Shanghai, August 2023",
         "Research Institute of Intelligent Complex Systems, Fudan University, August 2023",
         "Brain Cognition and Brain Disease Institute of SIAT, CAS, Shenzhen, August 2023"
-      ]
+      ],
+      "zh": {
+        "title": "从细胞层面的观察到分布式认知功能：皮层第一层中间神经元建模与 Patch-seq 数据分析",
+        "events": [
+          "2023 年 9 月 · 上海纽约大学，纽约大学–华东师范大学脑与认知科学联合研究所，线上报告",
+          "2023 年 8 月 · 北京师范大学非平衡系统研究所",
+          "2023 年 8 月 · 西安交通大学类脑智能研究中心",
+          "2023 年 8 月 · 上海临港实验室",
+          "2023 年 8 月 · 复旦大学智能复杂体系研究院",
+          "2023 年 8 月 · 深圳，中国科学院深圳先进技术研究院脑认知与脑疾病研究所"
+        ]
+      }
     }
   ],
   "awards": [],
@@ -80,21 +148,36 @@
         "PRX Life",
         "Chaos",
         "eNeuro"
-      ]
+      ],
+      "zh": {
+        "title": "期刊审稿"
+      }
     }
   ],
   "conferences": [
     {
       "title": "Duet Predictive Coding Unifies Mismatch Response and Deviant Detection: Theoretical Predictions and Data Validation",
-      "detail": "Society for Neuroscience, San Diego, 2025. Poster presentation."
+      "detail": "Society for Neuroscience, San Diego, 2025. Poster presentation.",
+      "zh": {
+        "title": "Duet Predictive Coding 如何统一解释失匹配反应与偏差检测：理论预测和数据验证",
+        "detail": "2025 年 · 圣迭戈，SfN 年会，墙报。"
+      }
     },
     {
       "title": "Alignment between stimuli and prediction can explain deviant detection in a parsimonious model",
-      "detail": "Cosyne, Lisbon, 2024. Poster presentation."
+      "detail": "Cosyne, Lisbon, 2024. Poster presentation.",
+      "zh": {
+        "title": "用简约模型解释偏差检测：刺激与预测的匹配程度如何影响反应",
+        "detail": "2024 年 · 里斯本，COSYNE，墙报。"
+      }
     },
     {
       "title": "Independent noise synchronizing population rhythms of networks of pulse-coupled oscillators",
-      "detail": "SIAM Conference on Applications of Dynamical Systems, Snowbird, 2017. Minisymposium talk."
+      "detail": "SIAM Conference on Applications of Dynamical Systems, Snowbird, 2017. Minisymposium talk.",
+      "zh": {
+        "title": "独立噪声如何使脉冲耦合振子网络的群体节律同步",
+        "detail": "2017 年 · Snowbird，SIAM 动力系统应用会议，专题研讨会报告。"
+      }
     }
   ]
 }

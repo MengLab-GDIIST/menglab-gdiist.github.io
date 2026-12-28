@@ -15,6 +15,12 @@ assets/images/
 !/assets/images/people/*-clean.png
 !/assets/images/people/yuanping-yang-retouched.png
 !/assets/images/people/[678].png
+/生活照/
+/Photo-Life/
+!/assets/images/life/
+!/assets/images/life/*.webp
+!/assets/images/people/*-casual.jpg
+!/assets/images/people/*-casual.png
 !/assets/images/research/muffin-dog.png
 !/assets/images/research/42_84.12cm16比9课题组图片[23].jpg
 /.preview-org.tmp

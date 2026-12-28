@@ -3,23 +3,43 @@
   "positions": [
     {
       "title": "Postdoctoral Researchers",
-      "requirement": "Ph.D. in computational neuroscience, machine learning, or a related field. Experience in electrophysiology or computational modeling is preferred."
+      "requirement": "Ph.D. in computational neuroscience, machine learning, or a related field. Experience in electrophysiology or computational modeling is preferred.",
+      "zh": {
+        "title": "博士后",
+        "requirement": "具有计算神经科学、机器学习或相关专业博士学位。有电生理或计算建模经验者优先。"
+      }
     },
     {
       "title": "Ph.D. Students",
-      "requirement": "Bachelor’s or master’s degree in mathematics, physics, computer science, neuroscience, or a related field, with a strong interest in computational neuroscience."
+      "requirement": "Bachelor’s or master’s degree in mathematics, physics, computer science, neuroscience, or a related field, with a strong interest in computational neuroscience.",
+      "zh": {
+        "title": "博士研究生",
+        "requirement": "具有数学、物理、计算机科学、神经科学或相关专业学士或硕士学位，对计算神经科学有浓厚兴趣。"
+      }
     },
     {
       "title": "Master’s Students",
-      "requirement": "Bachelor’s degree in a related field, with a solid foundation in programming and mathematics."
+      "requirement": "Bachelor’s degree in a related field, with a solid foundation in programming and mathematics.",
+      "zh": {
+        "title": "硕士研究生",
+        "requirement": "具有相关专业学士学位，具备扎实的编程和数学基础。"
+      }
     },
     {
       "title": "Research Assistants",
-      "requirement": "Bachelor’s degree or above. Work on experimental data analysis and simulation platform maintenance."
+      "requirement": "Bachelor’s degree or above. Work on experimental data analysis and simulation platform maintenance.",
+      "zh": {
+        "title": "科研助理",
+        "requirement": "本科及以上学历，参与实验数据分析和仿真平台维护。"
+      }
     },
     {
       "title": "Undergraduate Researchers / Interns",
-      "requirement": "Current undergraduate students interested in a thesis project or a short-term research internship."
+      "requirement": "Current undergraduate students interested in a thesis project or a short-term research internship.",
+      "zh": {
+        "title": "本科生与科研实习生",
+        "requirement": "欢迎希望在课题组完成毕业设计或参加短期科研实习的在读本科生。"
+      }
     }
   ],
   "application": "Please email your CV, including research experience and representative work, and a short statement of your research interests. Include the position you are applying for and your name in the email subject. Interviews will be arranged after the initial review.",
@@ -27,5 +47,14 @@
     "Computing resources and experimental platforms at GIIST.",
     "Collaboration and exchange opportunities with universities including NYU and Northwestern.",
     "Competitive compensation and opportunities for growth."
-  ]
+  ],
+  "zh": {
+    "intro": "如果你对预测编码、计算神经科学或类脑智能感兴趣，欢迎加入我们。",
+    "offer": [
+      "广东省智能科学与技术研究院的计算资源和实验平台。",
+      "与纽约大学、西北大学等高校合作交流的机会。",
+      "有竞争力的薪酬和个人发展机会。"
+    ],
+    "application": "请通过邮件发送个人简历，列出科研经历和代表性工作，并简要介绍你的研究兴趣。请在邮件主题中注明应聘岗位和姓名。初审通过后，我们会联系你安排面试。"
+  }
 }

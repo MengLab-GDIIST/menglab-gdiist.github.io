@@ -1,0 +1,53 @@
+{
+  "slogan": "Ride the tide. Break new ground. Enjoy the journey.",
+  "photos": [
+    {
+      "src": "/assets/images/life/lab-start.webp",
+      "alt": "Six members of the lab gathered around a restaurant table",
+      "caption": "Getting the lab started",
+      "zh": {
+        "caption": "建组初聚",
+        "alt": "六位课题组成员在餐厅围桌而坐"
+      }
+    },
+    {
+      "src": "/assets/images/life/tianti.webp",
+      "alt": "Group portrait in front of the conference backdrop",
+      "caption": "Tianti Camp with Prof. Fuqiang Xu",
+      "zh": {
+        "caption": "天梯营 · 与徐富强老师合影",
+        "alt": "天梯营活动现场合影"
+      }
+    },
+    {
+      "src": "/assets/images/life/hermann.webp",
+      "alt": "Three people on a San Diego beach at sunset",
+      "caption": "With Hermann and Bennet @ San Diego",
+      "zh": {
+        "caption": "圣迭戈 · 与 Hermann 和 Bennet 一起",
+        "alt": "日落时分，三人在圣迭戈海边合影"
+      }
+    },
+    {
+      "src": "/assets/images/life/alumni.webp",
+      "alt": "Wang Lab alumni sharing a meal by the window",
+      "caption": "Wang Lab alumni reunion @ Frankfurt",
+      "zh": {
+        "caption": "法兰克福 · Wang Lab 老友重聚",
+        "alt": "Wang Lab 的老朋友们在窗边聚餐"
+      }
+    },
+    {
+      "src": "/assets/images/life/cosyne.webp",
+      "alt": "Two conference attendees on a sunny terrace",
+      "caption": "COSYNE 2024 · With Hannah @ Lisbon",
+      "zh": {
+        "caption": "COSYNE 2024 · 和 Hannah 在里斯本",
+        "alt": "两位参会者在阳光下的露台合影"
+      }
+    }
+  ],
+  "zh": {
+    "slogan": "乘潮而行，开拓新境，乐在途中。"
+  }
+}

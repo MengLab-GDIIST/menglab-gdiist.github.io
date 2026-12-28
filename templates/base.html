@@ -1,28 +1,57 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="$lang" data-theme="morning">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="$description">
-  <meta name="theme-color" content="#1c1c1d">
+  <meta name="theme-color" content="#F4F8FA">
+  <link rel="alternate" hreflang="en" href="$english">
+  <link rel="alternate" hreflang="zh-CN" href="$chinese">
   <title>$title</title>
   <link rel="icon" href="$favicon" type="image/svg+xml">
   <link rel="stylesheet" href="$fonts">
   <link rel="stylesheet" href="$css">
-  <script>try{var t=localStorage.getItem('v4-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+  <script>
+    const tideKey = 'lab-tide';
+    function readTide() {
+      try { return localStorage.getItem(tideKey) || 'auto'; }
+      catch { return 'auto'; }
+    }
+    function applyTide(mode) {
+      const hour = new Date().getHours();
+      const local = hour < 6 || hour >= 18 ? 'moon' : hour < 12 ? 'morning' : 'glass';
+      document.documentElement.dataset.theme = ['morning','glass','moon'].includes(mode) ? mode : local;
+    }
+    applyTide(readTide());
+  </script>
   <script src="$js" defer></script>
 </head>
 <body>
-  <a href="#main" class="skip-link">Skip to content</a>
+  <a href="#main" class="skip-link">$skip</a>
   <header class="site-header">
     <div class="header-inner">
       <a class="$brand_class" href="$home">$name</a>
-      <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-controls="navigation" aria-expanded="false"><span></span><span></span><span></span></button>
-      <nav id="navigation" aria-label="Main navigation">$nav</nav>
-      <button class="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z"/><path d="m17 2 .7 2.3L20 5l-2.3.7L17 8l-.7-2.3L14 5l2.3-.7ZM22 9v4m-2-2h4"/></svg></button>
+      <button class="menu-toggle" type="button" aria-label="$menu" aria-controls="navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav id="navigation" aria-label="$navigation">$nav</nav>
+      <a class="language-switch" href="$other" lang="$other_lang" hreflang="$other_lang">$switch</a>
+      <div class="tide-picker">
+        <button class="theme-toggle" type="button" aria-label="$theme" aria-expanded="false" aria-controls="tide-options">
+          <svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <g class="morning-icon"><path d="M2 17h20M6 21h12M6 14a6 6 0 0 1 12 0M12 2v3M3 6l2 2M21 6l-2 2"/></g>
+            <g class="glass-icon"><path d="M2 7q5-4 10 0t10 0M2 12q5-4 10 0t10 0M2 17q5-4 10 0t10 0"/></g>
+            <g class="moon-icon"><path d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z"/></g>
+          </svg>
+        </button>
+        <div id="tide-options" role="group" aria-label="$colors" hidden>
+          <button type="button" data-mode="auto">$auto <small>$local</small></button>
+          <button type="button" data-mode="morning">$morning</button>
+          <button type="button" data-mode="glass">$glass</button>
+          <button type="button" data-mode="moon">$moon</button>
+        </div>
+      </div>
     </div>
   </header>
   <main id="main" class="container">$content</main>
-  <footer class="site-footer"><div class="footer-inner"><p>© $year $display_name. $footer.</p><p>$institute</p><div class="footer-links"><a href="$research">Research</a><a href="$openings">Openings</a></div></div></footer>
+  <footer class="site-footer"><div class="footer-inner"><p>© $year $name</p><p>$institute</p><div class="footer-links"><a href="$research">$research_label</a><a href="$openings">$join_label</a></div></div></footer>
 </body>
 </html>

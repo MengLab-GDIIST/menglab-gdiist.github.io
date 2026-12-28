@@ -1,9 +1,7 @@
 {
-  "name": "Hongyu Meng",
-  "first_name": "Hongyu",
-  "last_name": "Meng",
+  "name": "John Hongyu Meng (孟洪宇)",
   "role": "Principal Investigator",
-  "lab": "Lab of Predictive Coding and Cognitive System",
+  "lab": "Predictive Coding and Cognitive System Lab",
   "institute": "Guangdong Institute of Intelligence Science and Technology",
   "email": "menghongyu@gdiist.cn",
   "office": "Room 1811",
@@ -13,9 +11,25 @@
   "scholar": "",
   "orcid": "",
   "biography": [
-    "I am a Principal Investigator at the Guangdong Institute of Intelligence Science and Technology (GIIST) since August 2026, where I lead the Lab of Predictive Coding and Cognitive System. Previously, I was a postdoctoral researcher at the NYU Center for Neural Science, working with Prof. Xiao-Jing Wang. I received my Ph.D. in Applied Mathematics from Northwestern University, advised by Prof. Hermann Riecke, and my B.S. in Applied Mathematics from Peking University.",
-    "My research focuses on understanding how the brain computes predictions and prediction errors, and translating these principles into efficient brain-inspired intelligence."
+    "We are a diverse team of researchers brought together by a shared curiosity about how the brain constructs and maintains internal models of the world, how it uses these models to predict changes in the external environment, how prediction errors drive the updating of internal models, and how these processes can inspire advances in artificial intelligence and novel hardware architectures."
   ],
-  "openings": "I am actively looking for motivated postdoctoral researchers, Ph.D. and master’s students, research assistants, and research interns to join our group. We welcome applicants interested in computational neuroscience, predictive coding, and brain-inspired intelligence.",
-  "footer": "Lab of Predictive Coding and Cognitive System"
+  "research_intro": "Our research focuses on two main areas.",
+  "openings": "We are actively looking for motivated researchers, from interns to postdocs, to join our team.",
+  "zh": {
+    "name": "孟洪宇",
+    "role": "课题组负责人",
+    "lab": "预测编码与认知系统课题组",
+    "institute": "广东省智能科学与技术研究院",
+    "description": "我们研究大脑如何预测外界变化、如何从预测误差中学习，并探索这些机制在类脑智能和神经形态计算中的应用。",
+    "question": "大脑是如何做出预测的？",
+    "questions": [
+      "大脑如何根据过去的经验建立关于外部世界的内部模型？",
+      "大脑如何利用这一模型预测接下来会发生什么？",
+      "当预测与实际情况不符时，大脑如何利用预测误差更新内部模型？",
+      "如何将这些计算原理应用于人工智能算法和新型硬件的设计？"
+    ],
+    "biography": ["在本课题组，我们结合各自的学科背景，从不同角度共同探索这些问题。"],
+    "research_intro": "我们的研究主要分为以下两个方向：",
+    "openings": "从科研实习生到博士后，我们欢迎各个阶段、对科研充满热情的伙伴加入。"
+  }
 }

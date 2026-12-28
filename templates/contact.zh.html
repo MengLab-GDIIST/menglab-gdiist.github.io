@@ -1,0 +1,27 @@
+<h2>学术交流与合作</h2>
+<p>如果你有想讨论的科学问题或合作想法，欢迎给孟洪宇写信：<a href="mailto:$email">$email</a>。</p>
+<h2>加入我们</h2>
+<p>请查阅<a href="$application">小红书招聘帖</a>，了解在招岗位和申请流程。</p>
+<div id="contact-demo" hidden>
+<form id="contact-form" method="post" enctype="multipart/form-data">
+  <small id="contact-note">仅供本地测试。文件不会上传，邮件不会发出。刷新页面后，测试留言将清空。</small>
+  <div class="contact-pair">
+    <label>姓名<span>（选填）</span><input name="name" autocomplete="name" maxlength="100"></label>
+    <label>邮箱<input name="email" type="email" autocomplete="email" required maxlength="254"></label>
+  </div>
+  <label>主题<input name="subject" required maxlength="180"></label>
+  <label>留言内容<textarea name="message" rows="6" maxlength="10000" required></textarea></label>
+  <label>附件<span>（选填）</span>
+    <input name="attachment" type="file" accept=".pdf,application/pdf" aria-describedby="file-help">
+    <small id="file-help">限一个 PDF 文件，大小不超过 10 MB。</small>
+  </label>
+  <button type="submit" disabled>预览提交结果</button>
+  <output role="status" aria-live="polite"></output>
+</form>
+<section id="mail-preview" hidden>
+  <h2>定时邮件预览</h2>
+  <p>实验室管理员 · 北京时间（UTC+8）</p>
+  <div></div>
+  <button type="button">清空测试留言</button>
+</section>
+</div>

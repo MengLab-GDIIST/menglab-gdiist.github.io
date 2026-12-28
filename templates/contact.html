@@ -1,0 +1,27 @@
+<h2>Research &amp; collaboration</h2>
+<p>For scientific discussions or collaboration proposals, email John Hongyu Meng at <a href="mailto:$email">$email</a>.</p>
+<h2>Joining the lab</h2>
+<p>See our <a href="$application">recruitment post on Xiaohongshu</a> for current openings and application instructions.</p>
+<div id="contact-demo" hidden>
+<form id="contact-form" method="post" enctype="multipart/form-data">
+  <small id="contact-note">Local preview only. Nothing is uploaded or emailed. Reloading clears all test messages.</small>
+  <div class="contact-pair">
+    <label>Name <span>(optional)</span><input name="name" autocomplete="name" maxlength="100"></label>
+    <label>Email<input name="email" type="email" autocomplete="email" required maxlength="254"></label>
+  </div>
+  <label>Subject<input name="subject" required maxlength="180"></label>
+  <label>Message<textarea name="message" rows="6" maxlength="10000" required></textarea></label>
+  <label>Attachment <span>(optional)</span>
+    <input name="attachment" type="file" accept=".pdf,application/pdf" aria-describedby="file-help">
+    <small id="file-help">One PDF, up to 10 MB.</small>
+  </label>
+  <button type="submit" disabled>Preview submission</button>
+  <output role="status" aria-live="polite"></output>
+</form>
+<section id="mail-preview" hidden>
+  <h2>Scheduled email preview</h2>
+  <p>Lab manager · Beijing time (UTC+8)</p>
+  <div></div>
+  <button type="button">Clear test messages</button>
+</section>
+</div>

@@ -14,7 +14,7 @@
   },
   {
     "year": 2026,
-    "title": "In Search of Transcriptomic Correlates of Neuronal Firing-Rate Adaptation across Subtypes, Regions, and Species: A Patch-seq Analysis",
+    "title": "Patch-seq analysis reveals transcriptomic correlates of neuronal firing rate adaptation across subtypes and species",
     "authors": [
       "Meng JH*",
       "Kang Y*",
@@ -26,11 +26,76 @@
       "Wang X-J"
     ],
     "venue": "iScience",
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.isci.2026.117712",
     "selected": true,
-    "citation": "iScience, 2026. Accepted.",
+    "citation": "iScience, 29(11):117712, 2026.",
     "badge": "iScience ’26",
     "preprint": "https://doi.org/10.1101/2024.12.05.627057"
+  },
+  {
+    "year": 2026,
+    "title": "Neural mechanisms of cortical predictive processing: A collaborative community experiment through the OpenScope program",
+    "authors": [
+      "Aizenbud I",
+      "Audette NJ",
+      "Auksztulewicz R",
+      "Basiński K",
+      "Bastos AM",
+      "Berry MJ II",
+      "Canales-Johnson A",
+      "Choi H",
+      "Clopath C",
+      "Cohen U",
+      "Costa RP",
+      "De Filippo R",
+      "Doronin R",
+      "Durand S",
+      "Errington SP",
+      "Gavornik JP",
+      "Gillon CJ",
+      "Granier A",
+      "Hamm JP",
+      "Hertäg L",
+      "Kennedy H",
+      "Kumar S",
+      "Ladd A",
+      "Ladret H",
+      "Lecoq JA",
+      "Maier A",
+      "McCarthy PT",
+      "Mei J",
+      "Mejias JF",
+      "Meng JH",
+      "Mikulasch FA",
+      "Mudrik N",
+      "Najafi F",
+      "Nejad K",
+      "Nejat H",
+      "Oweiss K",
+      "Petrovici MA",
+      "Priesemann V",
+      "Rudelt L",
+      "Ruediger S",
+      "Russo S",
+      "Salatiello A",
+      "Senn W",
+      "Sennesh EZ",
+      "Sima S",
+      "Uran C",
+      "Vasilevskaya A",
+      "Vezoli J",
+      "Vinck M",
+      "Wang X-J",
+      "Westerberg JA",
+      "Wilmes KA",
+      "Xiong YS"
+    ],
+    "venue": "Physiological Reviews",
+    "doi": "https://doi.org/10.1152/physrev.90063.2026",
+    "selected": true,
+    "citation": "Physiological Reviews, 2026. Published online December 9.",
+    "badge": "Physiol. Rev. ’26",
+    "preprint": "https://arxiv.org/abs/2504.09614"
   },
   {
     "year": 2026,
@@ -49,9 +114,26 @@
       "Wang X-J"
     ],
     "venue": "Biological Psychiatry",
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.biopsych.2026.08.017",
     "selected": false,
-    "citation": "Biological Psychiatry, 2026. Accepted.",
+    "citation": "Biological Psychiatry, 2026. Online ahead of print.",
+    "badge": "Biol. Psychiatry ’26"
+  },
+  {
+    "year": 2026,
+    "title": "Principles of large-scale cortical organization across species: network properties and hierarchical gradients",
+    "authors": [
+      "Magrou L",
+      "Froudist-Walsh S",
+      "Wang X-J",
+      "Meng JH",
+      "DeFelipe J",
+      "Murray JD"
+    ],
+    "venue": "Biological Psychiatry",
+    "doi": "https://doi.org/10.1016/j.biopsych.2026.11.005",
+    "selected": false,
+    "citation": "Biological Psychiatry, 2026. Online ahead of print.",
     "badge": "Biol. Psychiatry ’26"
   },
   {
@@ -65,7 +147,7 @@
     ],
     "venue": "bioRxiv",
     "doi": "https://doi.org/10.1101/2025.07.12.664417",
-    "selected": true,
+    "selected": false,
     "citation": "bioRxiv, 2025. Submitted.",
     "badge": "bioRxiv ’25"
   },
@@ -93,22 +175,6 @@
     "selected": false,
     "citation": "bioRxiv, 2025.",
     "badge": "bioRxiv ’25"
-  },
-  {
-    "year": 2025,
-    "title": "Neural mechanisms of predictive processing: a collaborative community experiment through the OpenScope program",
-    "authors": [
-      "Aizenbud I",
-      "Audette N",
-      "Auksztulewicz R",
-      "Meng JH*",
-      "and collaborators"
-    ],
-    "venue": "arXiv",
-    "doi": "https://arxiv.org/abs/2504.09614",
-    "selected": false,
-    "citation": "arXiv, 2025. Submitted.",
-    "badge": "arXiv ’25"
   },
   {
     "year": 2023,
@@ -189,22 +255,5 @@
     "selected": true,
     "citation": "Scientific Reports, 8:6949, 2018.",
     "badge": "Sci. Rep. ’18"
-  },
-  {
-    "year": null,
-    "title": "Principles of large-scale cortical organization across species: network properties and hierarchical gradients",
-    "authors": [
-      "Magrou L",
-      "Froudist-Walsh S",
-      "Wang X-J",
-      "Meng JH",
-      "DeFelipe J",
-      "Murray JD"
-    ],
-    "venue": "Manuscript submitted",
-    "doi": "",
-    "selected": false,
-    "citation": "Manuscript submitted.",
-    "badge": "Submitted"
   }
 ]

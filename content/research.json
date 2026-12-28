@@ -3,54 +3,101 @@
   "goals": [
     {
       "title": "Neural mechanisms of predictive coding",
-      "description": "How internal representations and prediction errors arise across cell types, circuits, and brain-wide networks."
+      "description": "How internal representations and prediction errors arise across cell types, circuits, and brain-wide networks.",
+      "zh": {
+        "title": "预测编码的神经机制",
+        "description": "从不同类型的神经元、局部环路到全脑网络，研究内部表征和预测误差的产生与传递机制。"
+      }
     },
     {
       "title": "Predictive coding and brain-inspired AI",
-      "description": "Integrating predictive coding, local learning, and SNNs for neuromorphic chips and intelligent systems."
+      "description": "Integrating predictive coding, local learning, and SNNs for neuromorphic chips and intelligent systems.",
+      "zh": {
+        "title": "预测编码与类脑智能",
+        "description": "将预测编码与局部学习机制引入脉冲神经网络（SNN），探索其在神经形态芯片和具身智能中的应用。"
+      }
     }
   ],
   "directions": [
     {
       "title": "Prediction error computation",
-      "description": "How the brain computes and encodes prediction errors, including top-down and bottom-up signal integration."
+      "description": "How the brain computes and encodes prediction errors, including top-down and bottom-up signal integration.",
+      "zh": {
+        "title": "预测误差的计算",
+        "description": "大脑如何整合自上而下的预测和自下而上的感觉信号，计算并编码两者的差异？"
+      }
     },
     {
       "title": "Cell-type-specific mechanisms",
-      "description": "Exploring the specific roles of different cell types (excitatory, inhibitory, VIP, SST) in predictive coding."
+      "description": "Exploring the specific roles of different cell types (excitatory, inhibitory, VIP, SST) in predictive coding.",
+      "zh": {
+        "title": "不同细胞类型的分工",
+        "description": "研究兴奋性神经元和不同类型的抑制性神经元（如 VIP、SST）在预测编码中各自承担的功能。"
+      }
     },
     {
       "title": "Neural dynamics",
-      "description": "How nonlinear dynamical processes in cortical circuits support prediction and error signal generation."
+      "description": "How nonlinear dynamical processes in cortical circuits support prediction and error signal generation.",
+      "zh": {
+        "title": "神经动力学",
+        "description": "研究皮层环路的非线性动力学如何产生预测信号和误差信号。"
+      }
     },
     {
       "title": "Spiking neural networks",
-      "description": "Building spiking neural network models with local learning rules for efficient spatiotemporal processing."
+      "description": "Building spiking neural network models with local learning rules for efficient spatiotemporal processing.",
+      "zh": {
+        "title": "脉冲神经网络",
+        "description": "构建采用局部学习规则的脉冲神经网络，高效处理时空信息。"
+      }
     },
     {
       "title": "Neuromorphic computing",
-      "description": "Implementing predictive coding algorithms on neuromorphic chips for low-power, high-efficiency computing."
+      "description": "Implementing predictive coding algorithms on neuromorphic chips for low-power, high-efficiency computing.",
+      "zh": {
+        "title": "神经形态计算",
+        "description": "在神经形态芯片上实现预测编码算法，探索如何兼顾计算效率与低功耗。"
+      }
     },
     {
       "title": "Embodied intelligence validation",
-      "description": "Validating brain-inspired algorithms on robotic platforms and virtual environments."
+      "description": "Validating brain-inspired algorithms on robotic platforms and virtual environments.",
+      "zh": {
+        "title": "具身智能验证",
+        "description": "在机器人平台和虚拟环境中检验类脑算法的表现。"
+      }
     }
   ],
   "sections": [
     {
       "title": "Where does \"Surprise\" come from?",
       "description": "As shown in the example, how do we distinguish a Chihuahua from a blueberry muffin? They share highly similar low-level features like color and shape. One hypothesis is that the brain differentiates them through high-level semantic features (dog vs. cake). So, should high-level prediction error signals be detected in the primary sensory cortex?",
-      "image": "/assets/images/research/muffin-dog.png"
+      "image": "/assets/images/research/muffin-dog.png",
+      "zh": {
+        "title": "“意外”从何而来？",
+        "description": "下图中的吉娃娃和蓝莓松饼，颜色和形状都很像，我们为什么还能分清它们？一种解释是，大脑用到了更高层次的语义信息，知道一个是狗，另一个是糕点。那么，我们能否在初级感觉皮层就检测到这种高层次的预测误差信号？"
+      }
     },
     {
       "title": "Neural mechanisms",
       "description": "Through single-neuron electrophysiology, multi-neuron dynamics, and predictive coding models, we reveal how the brain forms and transmits internal representations. We study how prediction errors are generated and propagated across different neuron types, local circuits, and brain-wide networks, from microscopic ion channels and synaptic plasticity to macroscopic brain networks.",
-      "image": "/assets/images/research/42_84.12cm16比9课题组图片2.jpg"
+      "image": "/assets/images/research/42_84.12cm16比9课题组图片2.jpg",
+      "zh": {
+        "title": "从神经元到全脑网络",
+        "description": "我们结合单神经元电生理、多神经元动力学和预测编码模型，研究大脑如何形成和传递内部表征。从离子通道和突触可塑性出发，我们追踪预测误差如何在不同类型的神经元和局部环路中产生，又如何在全脑网络中传播。"
+      }
     },
     {
       "title": "Brain-inspired intelligent algorithms",
       "description": "Translating neuroscience principles into brain-inspired algorithms. We migrate predictive coding mechanisms to Spiking Neural Networks (SNN), validate them through computer simulations, and finally implement low-power, high-efficiency perception and decision-making on embodied intelligence devices (e.g., robotic platforms), closing the loop from brain mechanisms to artificial intelligence.",
-      "image": "/assets/images/research/42_84.12cm16比9课题组图片3.jpg"
+      "image": "/assets/images/research/42_84.12cm16比9课题组图片3.jpg",
+      "zh": {
+        "title": "从大脑机制到类脑算法",
+        "description": "我们将预测编码机制引入脉冲神经网络（SNN），先用计算机仿真检验模型，再将算法部署到机器人等具身智能平台上，探索如何以更低的功耗完成感知与决策。"
+      }
     }
-  ]
+  ],
+  "zh": {
+    "mission": "大脑如何利用预测编码高效地感知和学习？我们希望弄清背后的神经机制，并把这些原理用于新一代类脑算法和神经形态计算系统。"
+  }
 }
