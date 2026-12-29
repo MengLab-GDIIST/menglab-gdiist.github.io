@@ -10,7 +10,8 @@
     "doi": "https://www.nature.com/articles/s41467-026-70354-x",
     "selected": true,
     "citation": "Nature Communications, 17:3868, 2026",
-    "badge": "Nat. Commun. ’26"
+    "badge": "Nat. Commun. ’26",
+    "pdf": "/assets/papers/meng-2026-mismatch.pdf"
   },
   {
     "year": 2026,
@@ -30,7 +31,8 @@
     "selected": true,
     "citation": "iScience, 29(11):117712, 2026.",
     "badge": "iScience ’26",
-    "preprint": "https://doi.org/10.1101/2024.12.05.627057"
+    "preprint": "https://doi.org/10.1101/2024.12.05.627057",
+    "pdf": "/assets/papers/meng-2026-patch-seq.pdf"
   },
   {
     "year": 2026,
@@ -95,7 +97,10 @@
     "selected": true,
     "citation": "Physiological Reviews, 2026. Published online December 9.",
     "badge": "Physiol. Rev. ’26",
-    "preprint": "https://arxiv.org/abs/2504.09614"
+    "preprint": "https://arxiv.org/abs/2504.09614",
+    "pdf": "https://journals.physiology.org/doi/pdf/10.1152/physrev.90063.2026",
+    "pdf_kind": "publisher",
+    "preprint_pdf": "https://arxiv.org/pdf/2504.09614"
   },
   {
     "year": 2026,
@@ -117,7 +122,9 @@
     "doi": "https://doi.org/10.1016/j.biopsych.2026.08.017",
     "selected": false,
     "citation": "Biological Psychiatry, 2026. Online ahead of print.",
-    "badge": "Biol. Psychiatry ’26"
+    "badge": "Biol. Psychiatry ’26",
+    "pdf": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223%2826%2901513-1/pdf",
+    "pdf_kind": "publisher"
   },
   {
     "year": 2026,
@@ -134,7 +141,42 @@
     "doi": "https://doi.org/10.1016/j.biopsych.2026.11.005",
     "selected": false,
     "citation": "Biological Psychiatry, 2026. Online ahead of print.",
-    "badge": "Biol. Psychiatry ’26"
+    "badge": "Biol. Psychiatry ’26",
+    "pdf": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223%2826%2901686-0/pdf",
+    "pdf_kind": "publisher"
+  },
+  {
+    "year": 2026,
+    "title": "Inhibitory and disinhibitory VIP interneuron-mediated circuits in neocortex",
+    "authors": [
+      "Dellal S",
+      "Zurita H",
+      "Kruglikov I",
+      "Valero M",
+      "Abad-Perez P",
+      "Geron E",
+      "Meng JH",
+      "Schuman B",
+      "Prönneke A",
+      "Hanson JL",
+      "Mir E",
+      "Ongaro M",
+      "Tremblay R",
+      "Picco M",
+      "Wang X-J",
+      "Buzsáki G",
+      "Machold R",
+      "Rudy B"
+    ],
+    "venue": "Neuron",
+    "doi": "https://doi.org/10.1016/j.neuron.2026.11.004",
+    "selected": false,
+    "citation": "Neuron, 2026. Online ahead of print.",
+    "badge": "Neuron ’26",
+    "preprint": "https://doi.org/10.1101/2025.02.26.640383",
+    "pdf": "https://www.cell.com/neuron/pdf/S0896-6273%2826%2900855-X.pdf",
+    "pdf_kind": "publisher",
+    "preprint_pdf": "https://www.biorxiv.org/content/10.1101/2025.02.26.640383v2.full.pdf"
   },
   {
     "year": 2025,
@@ -149,32 +191,9 @@
     "doi": "https://doi.org/10.1101/2025.07.12.664417",
     "selected": false,
     "citation": "bioRxiv, 2025. Submitted.",
-    "badge": "bioRxiv ’25"
-  },
-  {
-    "year": 2025,
-    "title": "Inhibitory and disinhibitory VIP IN-mediated circuits in neocortex",
-    "authors": [
-      "Dellal S",
-      "Zurita H",
-      "Valero M",
-      "Abad-Perez P",
-      "Kruglikov I",
-      "Meng JH",
-      "Prönneke A",
-      "Hanson JL",
-      "Mir E",
-      "Ongaro M",
-      "Wang X-J",
-      "Buzsáki G",
-      "Machold R",
-      "Rudy B"
-    ],
-    "venue": "bioRxiv",
-    "doi": "https://doi.org/10.1101/2025.02.26.640383",
-    "selected": false,
-    "citation": "bioRxiv, 2025.",
-    "badge": "bioRxiv ’25"
+    "badge": "bioRxiv ’25",
+    "pdf": "https://www.biorxiv.org/content/10.1101/2025.07.12.664417v3.full.pdf",
+    "pdf_kind": "preprint"
   },
   {
     "year": 2023,
@@ -196,7 +215,8 @@
     "doi": "https://elifesciences.org/articles/85893",
     "selected": false,
     "citation": "eLife, 12:e85893, 2023.",
-    "badge": "eLife ’23"
+    "badge": "eLife ’23",
+    "pdf": "/assets/papers/machold-2023-id2.pdf"
   },
   {
     "year": 2023,
@@ -211,7 +231,8 @@
     "doi": "https://doi.org/10.1523/JNEUROSCI.1876-22.2023",
     "selected": true,
     "citation": "Journal of Neuroscience, 43(18):3202–3218, 2023.",
-    "badge": "J. Neurosci. ’23"
+    "badge": "J. Neurosci. ’23",
+    "pdf": "/assets/papers/meng-2023-layer-1.pdf"
   },
   {
     "year": 2022,
@@ -224,7 +245,8 @@
     "doi": "https://doi.org/10.1371/journal.pcbi.1010338",
     "selected": true,
     "citation": "PLoS Computational Biology, 18(10):e1010338, 2022.",
-    "badge": "PLoS CB ’22"
+    "badge": "PLoS CB ’22",
+    "pdf": "/assets/papers/meng-2022-spine-plasticity.pdf"
   },
   {
     "year": 2021,
@@ -241,7 +263,9 @@
     "doi": "https://doi.org/10.1101/2021.01.28.428612",
     "selected": false,
     "citation": "bioRxiv, 2021.",
-    "badge": "bioRxiv ’21"
+    "badge": "bioRxiv ’21",
+    "pdf": "https://www.biorxiv.org/content/10.1101/2021.01.28.428612v1.full.pdf",
+    "pdf_kind": "preprint"
   },
   {
     "year": 2018,
@@ -254,6 +278,7 @@
     "doi": "https://www.nature.com/articles/s41598-018-24670-y",
     "selected": true,
     "citation": "Scientific Reports, 8:6949, 2018.",
-    "badge": "Sci. Rep. ’18"
+    "badge": "Sci. Rep. ’18",
+    "pdf": "/assets/papers/meng-2018-synchronization.pdf"
   }
 ]

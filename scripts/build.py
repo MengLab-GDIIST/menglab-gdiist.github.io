@@ -48,7 +48,9 @@ def url(path='/'):
     return BASE + '/' + str(path).lstrip('/')
 
 def link(href, text, css=''):
-    destination = page_url(href, zh) if href.startswith('/') else href
+    destination = href
+    if href.startswith('/'):
+        destination = url(href) if href.startswith('/assets/') else page_url(href, zh)
     return f'<a href="{e(destination)}"' + (f' class="{css}"' if css else '') + f'>{e(text)}</a>'
 
 NAV = ['', 'team', 'publications', 'resources', 'life', 'contact']
@@ -66,6 +68,19 @@ def social():
         result += f'<a href="{e(destination)}" aria-label="{label}" title="{label}"><svg viewBox="0 0 32 32" aria-hidden="true">{ICONS[key]}</svg></a>'
     return '<div class="social">' + result + '</div>'
 
+def paper_buttons(paper):
+    labels = {'doi':'DOI', 'pdf':'PDF', 'preprint':'PREPRINT', 'code':'CODE',
+              'data':'DATA', 'slides':'SLIDES', 'video':'VIDEO'}
+    if paper.get('pdf_kind') == 'publisher':
+        labels['pdf'] = tr('Journal PDF', '期刊 PDF')
+    if paper.get('pdf_kind') == 'preprint':
+        labels['pdf'] = tr('Preprint PDF', '预印本 PDF')
+    if paper.get('preprint_pdf'):
+        labels.pop('preprint')
+        labels['preprint_pdf'] = tr('Preprint PDF', '预印本 PDF')
+    return ''.join(link(paper[key], label, 'paper-button')
+                   for key,label in labels.items() if paper.get(key))
+
 def render_papers(items):
     years = sorted({p['year'] for p in items if p['year'] is not None}, reverse=True)
     if any(p['year'] is None for p in items): years.append(None)
@@ -79,7 +94,7 @@ def render_papers(items):
                 extra = ', '.join(author(a) for a in authors[3:])
                 author_html = ', '.join(author(a) for a in authors[:3]) + f'<span class="author-more">, <button type="button" class="authors-toggle" aria-expanded="false">{tr(f"and {len(authors)-3} more authors", f"另有 {len(authors)-3} 位作者")}</button><span class="extra-authors" hidden>{extra}</span></span>'
             else: author_html = ', '.join(author(a) for a in authors)
-            buttons = ''.join(link(p[key], label, 'paper-button') for key,label in [('doi','DOI'),('pdf','PDF'),('preprint','PREPRINT'),('code','CODE'),('data','DATA'),('slides','SLIDES'),('video','VIDEO')] if p.get(key))
+            buttons = paper_buttons(p)
             records += f'<article class="paper"><div class="paper-badge"><span>{e(p.get("badge",p["venue"]))}</span></div><div class="paper-body"><h3>{e(p["title"])}</h3><p class="authors">{author_html}</p><p class="citation"><em>{e(p.get("citation",p["venue"]))}</em></p><div class="paper-links">{buttons}</div></div></article>'
         result += f'<section class="paper-year"><h2 class="year">{e(year if year is not None else "In review")}</h2><div class="year-papers">{records}</div></section>'
     return '<div class="publications">' + result + '</div>'
@@ -198,12 +213,24 @@ for source in (ROOT/'content').glob('*.json'):
             raise ValueError(path)
         (dist/path).parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(ROOT/path, dist/path)
+# Only publish PDFs explicitly listed in the publication catalog.
+papers = [p for p in data('publications') if p.get('published', True)]
+for paper in papers:
+    pdf = paper.get('pdf', '')
+    if pdf.startswith('/'):
+        if not re.fullmatch(r'/assets/papers/[a-z0-9-]+[.]pdf', pdf):
+            raise ValueError(f'Invalid paper path: {pdf}')
+        source = ROOT/pdf[1:]
+        with source.open('rb') as stream:
+            if stream.read(5) != b'%PDF-':
+                raise ValueError(f'Invalid PDF: {pdf}')
+        (dist/'assets'/'papers').mkdir(exist_ok=True)
+        shutil.copy2(source, dist/pdf[1:])
 for zh in (False, True):
     site = data('site')
     name = e(site['lab'])
     research = data('research')
     members = sorted(data('members'), key=lambda x: x.get('order', 100))
-    papers = [p for p in data('publications') if p.get('published', True)]
     news = sorted(data('news'), key=lambda n: n['date'], reverse=True)
     academic = data('academic')
     openings = data('openings')
@@ -218,7 +245,7 @@ for zh in (False, True):
         'join': (tr('Openings','加入我们'),render_openings()),
         'news': (tr('News','最新动态'),render_news(news)),
         'resources': (tr('Resources','资源'),fragment('resources').substitute(
-            github=e(site['github']), teaching=page_url('/teaching/',zh))),
+            github=e(site['github']), publications=page_url('/publications/',zh), teaching=page_url('/teaching/',zh))),
         'life': (tr('Life','生活'),render_life()),
         'contact': (tr('Contact','联系'),fragment('contact').substitute(
             email=e(site['email']),application=application_url)),
